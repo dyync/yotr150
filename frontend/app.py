@@ -3117,17 +3117,16 @@ def create_app():
                 [vip_image_input_path,vip_cv2_bleistift_pinsel],
                 [vip_output,vip_output_text]
             )
-            
-
-
-
-                            
+                    
             vip_cv2_bleistift_pinsel.change(
                 vip_generate_bleistift,
                 [vip_image_input_path,vip_cv2_bleistift_pinsel],
                 [vip_output,vip_output_text]
             )
-                            
+
+
+
+
             btn_vip_generate_point.click(
                 get_vip_image_path,
                 vip_image_input,
@@ -3142,7 +3141,7 @@ def create_app():
                 [vip_output,vip_output_text]
             )
                                     
-            btn_vip_generate_point.change(
+            vip_cv2_point_color.change(
                 vip_generate_point,
                 [vip_image_input_path,vip_cv2_point_color],
                 [vip_output,vip_output_text]
